@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MYSQL_TR8_CRUD/MYSQL_TR8_CRUD.vcxproj" Id="1aedc469-c5f9-41cd-9adb-46f52d22f8a4" />
+</Solution>
